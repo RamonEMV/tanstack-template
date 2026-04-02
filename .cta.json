@@ -1,0 +1,25 @@
+{
+  "projectName": "tanstack-test",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "npm",
+  "includeExamples": true,
+  "tailwind": true,
+  "addOnOptions": {
+    "drizzle": {
+      "database": "mysql"
+    }
+  },
+  "envVarValues": {},
+  "git": false,
+  "routerOnly": false,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "eslint",
+    "better-auth",
+    "tanstack-query",
+    "drizzle",
+    "shadcn"
+  ]
+}
